@@ -36,7 +36,7 @@ const MultipleComponent: React.FC<QuestionCardTypes> = ({card: {question, answer
                  ref={frontEl}>
                 <div
                     className={style.titleQ}
-                    dangerouslySetInnerHTML={{__html: question}}
+                    children={question}
                 />
                 {image && <img width="100%" height="89" alt="" src={image}/>}
                 <div className={style.cardOptions}>
