@@ -35,7 +35,7 @@ const Questions: React.FC<QuestionTypes> = ({
                        isActive={isActive}/>
             </span>
             <div className={style.titleQ}>
-                <h2 dangerouslySetInnerHTML={{__html: question}}/>
+                <h2 children={question}/>
                 {image && <img width="220px" height="89" alt="" src={image}/>}
             </div>
             <div className={style.answerContainer}>
@@ -48,7 +48,7 @@ const Questions: React.FC<QuestionTypes> = ({
                         <button key={`${index} + ${Date.now()}`}
                                 onClick={() => handleAnswer(ans)}
                                 className={`${style.answer} ${trueColor}`}
-                                dangerouslySetInnerHTML={{__html: ans}}/>
+                                children={ans}/>
                     )
                 })}</div>
                 <div className={style.blockBtnNext}>
